@@ -29,7 +29,7 @@ export default function QuoteForm() {
             <SectionHeading
               eyebrow="Get Started"
               title="Ready to clear it out?"
-              description="Tell us what you need removed and we&apos;ll help you figure out the next step."
+              description="Tell us what you need removed and we&#39;ll help you figure out the next step."
             />
 
             <div className="mt-9 flex flex-col gap-4">
@@ -74,7 +74,7 @@ export default function QuoteForm() {
                   Request received
                 </h3>
                 <p className="mt-2 max-w-xs text-sm text-steel">
-                  Thanks — we&apos;ll be in touch shortly. Need it faster? Call {business.phone}.
+                  Thanks — we&#39;ll be in touch shortly. Need it faster? Call {business.phone}.
                 </p>
               </div>
             ) : (
